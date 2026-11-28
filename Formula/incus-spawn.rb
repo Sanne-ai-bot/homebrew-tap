@@ -1,6 +1,6 @@
 class IncusSpawn < Formula
   desc "Safe sandboxes for AI coding agents"
-  homepage "https://github.com/Sanne/incus-spawn"
+  homepage "https://isx.run"
   version "0.6.1"
   license "Apache-2.0"
 
@@ -77,7 +77,7 @@ class IncusSpawn < Formula
       Afterwards brew autoremove removes vfkit. Details:
       https://isx.run/docs/faq#how-do-i-upgrade-a-mac-whose-vm-ran-with-vfkit
 
-      Documentation: https://github.com/Sanne/incus-spawn
+      Documentation: https://isx.run/docs
     EOS
   end
 
