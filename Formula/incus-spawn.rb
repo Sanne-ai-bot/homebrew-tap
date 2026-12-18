@@ -1,33 +1,33 @@
 class IncusSpawn < Formula
   desc "Safe sandboxes for AI coding agents"
   homepage "https://isx.run"
-  version "0.6.5"
+  version "0.6.6"
   license "Apache-2.0"
 
   url "https://github.com/Sanne/incus-spawn/releases/download/v#{version}/incus-spawn-macos-aarch64"
-  sha256 "d0cb050060cf6c15aeedc267cdfb02a49b910b82aa7a4778427c1e60b591c248"
+  sha256 "91f4993edecff756b3a4bb26bfe11744c43fb7736649b0183ffa45888b88a240"
 
   depends_on macos: :sequoia
   depends_on arch: :arm64
 
   resource "isx-proxy" do
-    url "https://github.com/Sanne/incus-spawn/releases/download/v0.6.5/isx-proxy-macos-aarch64"
-    sha256 "b6044e9b156290e0a8daa24af72428539019a5f26ce8c417799dac83bcfb8fd3"
+    url "https://github.com/Sanne/incus-spawn/releases/download/v0.6.6/isx-proxy-macos-aarch64"
+    sha256 "6388074d4018f555e478f43c7bb0df14bfb4838754a9673b173fd4b03fe323ef"
   end
 
   resource "isx-vm" do
-    url "https://github.com/Sanne/incus-spawn/releases/download/v0.6.5/isx-vm-macos-aarch64"
-    sha256 "effb452e820d7abad86a88c9b628da864600cf52fad517e80c51f83cad9dc7e7"
+    url "https://github.com/Sanne/incus-spawn/releases/download/v0.6.6/isx-vm-macos-aarch64"
+    sha256 "05ec555aec5f29361e127ca6943faa067095ddffded8a2796890c967bf9a54c2"
   end
 
   resource "git-remote-isx" do
-    url "https://github.com/Sanne/incus-spawn/releases/download/v0.6.5/git-remote-isx"
+    url "https://github.com/Sanne/incus-spawn/releases/download/v0.6.6/git-remote-isx"
     sha256 "3a0d717f18c6d35fc27266e291e3b91f725cdc17b272db7b2995abe4b72cf4b6"
   end
 
   resource "completions" do
-    url "https://github.com/Sanne/incus-spawn/releases/download/v0.6.5/completions.tar.gz"
-    sha256 "a617e0310ddfb4b7790831ca799eae9f27198af8559fb4b6e0274564fe7201ac"
+    url "https://github.com/Sanne/incus-spawn/releases/download/v0.6.6/completions.tar.gz"
+    sha256 "d4379c7f384c4efa2d165231c90bb5597680dbb03cf24d5dc63f3cc38c04ded4"
   end
 
   def install
